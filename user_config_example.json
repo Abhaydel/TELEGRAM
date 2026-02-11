@@ -1,0 +1,46 @@
+{
+    "personal_info": {
+        "full_name": "Rahul Sharma",
+        "email": "rahul.sharma@college.edu",
+        "phone": "+919876543210",
+        "college": "ABC Institute of Technology",
+        "department": "Computer Science Engineering",
+        "graduation_year": "2026",
+        "roll_number": "20CS001"
+    },
+    "academic_info": {
+        "cgpa": 8.5,
+        "tenth_percentage": 85.0,
+        "twelfth_percentage": 82.0,
+        "active_backlogs": 0,
+        "skills": [
+            "Python",
+            "Java",
+            "JavaScript",
+            "React",
+            "Node.js",
+            "SQL",
+            "MongoDB",
+            "Git",
+            "AWS"
+        ]
+    },
+    "preferences": {
+        "min_ctc": 5,
+        "preferred_roles": [
+            "Software Engineer",
+            "Full Stack Developer",
+            "Backend Developer",
+            "Data Analyst"
+        ],
+        "preferred_locations": [
+            "Bangalore",
+            "Hyderabad",
+            "Pune",
+            "Mumbai"
+        ],
+        "auto_apply_no_criteria": false
+    },
+    "resume_path": "/path/to/your/resume.pdf",
+    "notification_chat_id": null
+}

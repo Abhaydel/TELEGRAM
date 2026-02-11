@@ -1,0 +1,35 @@
+{
+    "personal_info": {
+        "full_name": "Abhay Vijay Goudar",
+        "email": "peabhaygoudar6@gmail.com",
+        "phone": "8050516187",
+        "college": "",
+        "department": "",
+        "graduation_year": "",
+        "roll_number": ""
+    },
+    "academic_info": {
+        "cgpa": 0.0,
+        "tenth_percentage": 0.0,
+        "twelfth_percentage": 0.0,
+        "active_backlogs": 0,
+        "skills": [
+            "Python",
+            "SQL",
+            "AWS",
+            "Git",
+            "HTML",
+            "CSS",
+            "Machine Learning",
+            "Data Science"
+        ]
+    },
+    "preferences": {
+        "min_ctc": 0,
+        "preferred_roles": [],
+        "preferred_locations": [],
+        "auto_apply_no_criteria": false
+    },
+    "resume_path": "\"C:\\Users\\abhay\\Downloads\\placemnets\\Abhay Vijay Goudar.pdf\"",
+    "notification_chat_id": 5166361196
+}
